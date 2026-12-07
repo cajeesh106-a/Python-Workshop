@@ -1,0 +1,35 @@
+PS C:\Users\ELCOT\Downloads> & "$env:LocalAppData\Programs\Python\Python314\python.exe" .\request_api.py
+HTTP Status Code: 200
+{
+    "id": "chatcmpl-f25d748f-561f-4c1c-b58d-1146c4e634ea",
+    "object": "chat.completion",
+    "created": 1796634871,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Imagine you are reading a very long novel. To understand a specific word on page 10, you might need to remember who the character was on page 2, and you might also need to predict what will happen on page 50 based on that same character.\n\nA **Transformer** is a specific type of neural network (an AI model) designed to handle exactly this kind of problem: understanding the **context** of data, especially text, by looking at all parts of the input **simultaneously** rather than one piece at a time.\n\nHere is a simple breakdown of how it works, using analogies:\n\n### 1. The Problem with Older AI\nBefore Transformers, AI models worked like a human reading a book: **one word at a time**.\n- If the sentence was \"The cat sat on the mat because **it** was tired,\" the old AI had to read \"The,\" then \"cat,\" then \"sat,\" all the way to \"it\" to realize \"it\" referred to \"cat.\"\n- **Problem:** If the sentence was very long, the AI could \"forget\" the beginning by the time it reached the end. It was like trying to hold a whole conversation in your short-term memory without writing anything down.\n\n### 2. The Transformer\u2019s Solution: \"Attention\"\nThe Transformer uses a mechanism called **Attention** (or \"Self-Attention\").\n- Think of it like a **glass table** with all the words laid out on it.\n- Instead of reading left to right, the AI looks at **every single word at once**.\n- For each word, it asks: *\"Which other words are most important in understanding me?\"*\n- In our example, when the AI looks at the word **\"it,\"** it checks all other words and assigns high \"attention\" to **\"cat\"** and **low attention** to \"mat\" or \"the.\"\n- This allows it to understand long, complex relationships instantly, no matter how far apart the words are.\n\n### 3. Key Components (In Simple Terms)\n\n| Component | Simple Analogy | Function |\n|-----------|----------------|----------|\n| **Encoder** | The **Reader** | Reviews the entire input (e.g., a question) and builds a detailed map of what it means, considering all context. |\n| **Decoder** | The **Writer** | Generates the output (e.g., an answer) word by word, but always referring back to the Encoder\u2019s map to keep things consistent. |\n| **Positional Encoding** | **Bookmarks** | Since the AI sees all words at once, it needs to know *where* each word is in the sequence. This acts like little bookmarks that tell the AI the order. |\n\n### 4. Why is it a Big Deal?\n- **Parallel Processing:** Because it looks at all words at once (instead of one by one), it can learn much **faster**.\n- **Long Context:** It can understand very long documents, code files, or conversations without \"forgetting\" the beginning.\n- **Performance:** It produces more natural, coherent, and accurate language than previous models.\n\n### Real-World Example\nImagine you ask an AI: **\"What color is the car that John parked near the tree?\"**\n\n- An old AI might get confused if \"John,\" \"car,\" \"tree,\" and \"color\" are far apart in a larger paragraph.\n- A **Transformer** looks at the whole sentence. It highlights:\n  - \"car\" \u2190 related to \"John parked\"\n  - \"color\" \u2190 the thing we want to know\n  - \"tree\" \u2190 extra detail, less important\n  - It then quickly determines: *\"The question is about the color of John\u2019s car.\"*\n\n### In Summary\nA Transformer is an AI model that **understands context by looking at all information at once** and using **attention** to figure out which parts are most relevant to any given part. This makes it incredibly powerful for tasks like translation, summarization, and answering questions \u2014 which is why it powers models like ChatGPT, Google\u2019s BERT, and many other modern AIs."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.230761555,
+        "prompt_tokens": 30,
+        "prompt_time": 0.002290743,
+        "completion_tokens": 874,
+        "completion_time": 1.769124326,
+        "total_tokens": 904,
+        "total_time": 1.7714150690000001
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_424cb89518",
+    "x_groq": {
+        "id": "req_01m97wgzxte9es0sxj0qwf7rsh",
+        "seed": 559438353
+    },
+    "service_tier": "on_demand"
+}

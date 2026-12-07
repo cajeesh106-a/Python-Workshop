@@ -1,0 +1,20 @@
+PS C:\Users\ELCOT\Downloads> & "$env:LocalAppData\Programs\Python\Python314\python.exe" .\3_groq_chat.py
+Chat Turn 1:
+Use a **for** loop to iterate over each element of the list, and perform whatever action you need inside the loop body. For example, printing each item:
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Check each element with `startswith('m')` inside the loop, and print it only when the condition is true.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+
+for item in items:
+    if item.startswith('m'):
+        print(item)   # prints: milk, maggi, mushroom
+```

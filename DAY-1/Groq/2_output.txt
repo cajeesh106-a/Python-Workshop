@@ -1,0 +1,16 @@
+PS C:\Users\ELCOT\Downloads> & "$env:LocalAppData\Programs\Python\Python314\python.exe" .\2_groq_message_response.py
+Call 1 (list):
+A Python list is an ordered collection of items that can be changed (added, removed, or modified) after it’s created. It can hold any mix of data types, such as numbers, strings, or even other lists.
+
+```python
+fruits = ["apple", "banana", "cherry"]  # a simple list of strings
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary stores data as **key‑value pairs**, letting you look up a value by its unique key. It’s written with curly braces `{}` and colons `:` separating keys from values.
+
+```python
+person = {"name": "Alice", "age": 30}
+print(person["name"])   # Output: Alice
+```
+---------------------------------------

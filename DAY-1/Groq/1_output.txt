@@ -1,0 +1,20 @@
+PS C:\Users\ELCOT\Downloads> & "$env:LocalAppData\Programs\Python\Python314\python.exe" .\1_groq_demo.py
+**Artificial Intelligence (AI) – a simple picture**
+
+Imagine you have a robot or a computer program that can *learn* and *make decisions* just like a person does. That’s what artificial intelligence is all about.
+
+1. **Learning** – Like how we learn from experience, AI can look at lots of examples (pictures, words, games, etc.) and figure out patterns. This is called *machine learning*.
+
+2. **Thinking/Reasoning** – After learning, AI can use those patterns to answer questions, recognize objects, translate languages, suggest a song, or even drive a car.
+
+3. **Doing tasks** – When you ask Siri, Google Assistant, or a chatbot to set a reminder or answer a trivia question, you’re using AI. It’s a tool that helps us do things faster or that would be hard for us to do manually.
+
+### A quick analogy
+- **Human brain:** You see many dogs, hear the word “dog,” and soon you can recognize any new dog you meet.
+- **AI:** Feed a computer thousands of pictures labeled “dog.” It learns the visual features of dogs and can later point out a dog in a new picture it has never seen before.
+
+### Why “Artificial”?
+Because the “intelligence” isn’t coming from a living brain; it’s built by people using code and data. The word “artificial” just means “made by humans.”
+
+### In short
+Artificial intelligence is **software that learns from data and then uses what it learned to solve problems or perform tasks**, much like a human would, but inside a computer.
